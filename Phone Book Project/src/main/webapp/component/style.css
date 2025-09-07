@@ -1,0 +1,337 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #ffffff;
+    color: #333333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+    font-size: 24px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    background-color: #e7f1ff;
+}
+
+.user-section {
+    display: flex;
+    align-items: center;
+}
+
+.username {
+    margin-right: 15px;
+    color: #555555;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.user-section a[href="login.jsp"],
+.user-section a[href="register.jsp"] {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #007bff;
+    color: white !important;
+    padding: 6px 14px;
+    margin-left: 8px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+}
+
+.user-section a[href="login.jsp"]:hover,
+.user-section a[href="register.jsp"]:hover {
+    background-color: #0056b3;
+}
+
+.logout {
+    text-decoration: none;
+    color: #dc3545;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.logout:hover {
+    background-color: #f8d7da;
+    color: #a71d2a;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .nav-links a {
+        padding: 10px;
+        width: 100%;
+        text-align: center;
+        border-radius: 0;
+    }
+
+    .user-section {
+        margin-top: 10px;
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .user-section a[href="login.jsp"],
+    .user-section a[href="register.jsp"] {
+        margin-left: 0;
+        margin-right: 10px;
+        padding: 8px 16px;
+        flex-grow: 1;
+        text-align: center;
+    }
+
+    .username {
+        margin-bottom: 8px;
+    }
+}
+
+.footer {
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.footer h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.footer h4 {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .footer h1 {
+        font-size: 20px;
+    }
+
+    .footer h4 {
+        font-size: 14px;
+    }
+}
+
+.hero-section {
+    background-image: url('../img/phone.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    margin: 0;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .hero-section {
+        height: 250px;
+    }
+
+        .hero-content h1 {
+        font-size: 28px;
+    }
+}
+
+/* To prevent unwanted horizontal scroll */
+html, body {
+    overflow-x: hidden;
+}
+
+
+
+
+form {
+    background-color: white;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; /* ensure padding included in width */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s;
+    box-sizing: border-box;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+p {
+    text-align: center;
+    color: #dc3545;
+    margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 90%;
+        margin: 20px auto;
+    }
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    resize: vertical; /* Allows vertical resizing only */
+    min-height: 100px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+
+input[type="submit"] {
+    background-color: #00bcd4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #0097a7;
+}
+
+
+
+.contact-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+.contact-table th, .contact-table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.contact-table th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.edit-btn, .delete-btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.edit-btn {
+    background-color: #2196f3;
+    color: white;
+}
+
+.delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #1976d2;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
+
